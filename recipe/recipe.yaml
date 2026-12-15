@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.69.0"
+  version: "1.71.1"
   python_min: "3.12"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   - url: https://files.pythonhosted.org/packages/source/o/openhands-sdk/openhands_sdk-${{ version }}.tar.gz
-    sha256: 7d292f4fef03e8b36af1886036df17d44e204120facbaf892fc6bb350dabe2c2
+    sha256: b94dde7f75d8708297c9cdffa0b645fb4a422f5c6fd0c6c6e543c2d00303ff5f
     patches:
       - optional-laminar.patch
   # The sdist omits LICENSE; this is the file from the v1.63.1 commit.
